@@ -9,9 +9,12 @@ positives, and a large library of naturally expressed peptides is the unlabeled 
 Upload a FASTA file or paste FASTA text.
 
 - Up to **128 sequences** per job.
-- Each sequence: uppercase amino-acid letters only (`A`–`Z`), at most **48 residues**.
-- Each header (the text after `>`) must be unique, contain no spaces, be at most 25 characters long, and use only
-  letters, digits and `- _ . : * #`.
+- Each sequence: letters only, at most **50 residues**. Lowercase is accepted and read as uppercase. Use the
+  standard amino-acid letters.
+- Each header is `>` followed by a **sequence ID**, optionally followed by a **description**:
+  - the ID is everything up to the first space. It must be unique, at most 64 characters, and use only letters,
+    digits and `- _ . : * # | + ~ /`;
+  - the description is free text, at most 256 characters.
 
 Example:
 
@@ -19,6 +22,8 @@ Example:
 >TAT
 GRKKRRQRRRPPQ
 >Penetratin
+RQIKIWFQNRRMKWKK
+>sp|P06332|ANTP_DROME homeodomain fragment 43-58 (synthetic)
 RQIKIWFQNRRMKWKK
 ```
 
