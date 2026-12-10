@@ -2,13 +2,13 @@
 QIRYRQCYFNPISCF
 >Cortistatin_14|Mouse
 PCKNFFWKTFSSCK
-> MiniProtein|Mouse
+>MiniProtein|Mouse
 KAIDFILTLYKAPR
 >BioactivePeptide
 DWLKAFYDKVAEKLKEAF
 >Allatostatin_A
 GSGQYAYGLGKAGQYSFGL
->Vassopressin
+>Vasopressin
 CYFQNCPRGG
 >Angiotensin_I
 NRVYIHPFTL
@@ -18,7 +18,7 @@ NCNKYGNACFGAH
 YGGFLRKYPK
 >MiniProtein|Human
 KCIPRKDKGCI
->SIFamide
+>SIFamide_1
 GYRKPPFNGSIF
 >DPP IV inhibitor
 CKDDQNPHSS
@@ -40,7 +40,7 @@ MIIYRDLISKK
 NYRWRCKNQN
 >TAT Fragment
 YGRKKRRQRRR
->SIFamide
+>SIFamide_2
 VYRKPPFNGSIF
 >Allatostatin B
 TSWGKYQGSW
